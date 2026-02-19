@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Order Wedding - Zhafran Printing</title>
+    <style>
+        /* TEMA WARNA SESUAI LOGO ZHAFRAN (GELAP, EMAS, BIRU) */
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #1a1a1a; /* Latar belakang gelap */
+            color: #f1f1f1; /* Teks warna terang */
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 600px; 
+            margin: auto; 
+            background: #2d2d2d; /* Warna kotak form abu-abu gelap elegan */
+            padding: 25px; 
+            border-radius: 10px; 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.5); 
+            border-top: 5px solid #3498db; /* Garis aksen biru di atas */
+        }
+        
+        .logo-container { text-align: center; margin-bottom: 20px; }
+        .logo { max-width: 220px; height: auto; }
+
+        h2 { text-align: center; color: #f1c40f; /* Warna emas */ margin-top: 0; }
+        h3 { color: #3498db; /* Warna biru */ border-bottom: 1px solid #444; padding-bottom: 5px; }
+        
+        .grup { margin-bottom: 15px; padding-bottom: 10px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; color: #ccc;}
+        
+        input[type="text"], input[type="number"], textarea { 
+            width: 100%; 
+            padding: 12px; 
+            background-color: #3d3d3d; /* Warna input field */
+            color: #fff;
+            border: 1px solid #555; 
+            border-radius: 6px; 
+            box-sizing: border-box; 
+            margin-bottom: 15px;
+        }
+        
+        input:focus, textarea:focus {
+            border-color: #f1c40f; /* Efek menyala emas saat diketik */
+            outline: none;
+        }
+
+        button { 
+            width: 100%; 
+            padding: 15px; 
+            background: #3498db; /* Tombol biru sesuai logo */
+            color: white; 
+            border: none; 
+            border-radius: 6px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            font-weight: bold; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+        button:hover { background: #2980b9; }
+        .note { font-size: 12px; color: #f39c12; margin-bottom: 15px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-container">
+        <img src="logo.jpg" alt="Logo Zhafran Printing" class="logo">
+    </div>
+
+    <h2>FORM ORDER WEDDING</h2>
+    <p style="text-align:center; font-size:14px; color:#bbb;">Silahkan isi data di bawah ini ya kak 🙏</p>
+
+    <div class="grup">
+        <label>Nama Pemesan:</label>
+        <input type="text" id="namaPemesan" placeholder="Contoh: Budi">
+        <label>No WA Aktif:</label>
+        <input type="number" id="noWa" placeholder="Contoh: 08123456789">
+        <label>Banyak Orderan:</label>
+        <input type="number" id="banyakOrder" placeholder="Contoh: 100">
+        <label>FORMAT:</label>
+        <input type="text" id="formatUndangan" placeholder="Contoh: ISLAM">
+        <label>Pria/Wanita yang didahulukan (di undangan):</label>
+        <input type="text" id="urutan" placeholder="Contoh: Pria">
+    </div>
+
+    <div class="grup">
+        <h3>1. CALON MEMPELAI WANITA</h3>
+        <label>Nama Lengkap:</label>
+        <input type="text" id="wLengkap">
+        <label>Nama Panggilan:</label>
+        <input type="text" id="wPanggilan">
+        <label>Putri ke- :</label>
+        <input type="text" id="wPutriKe">
+        <label>Nama Orang Tua:</label>
+        <input type="text" id="wOrtu" placeholder="Bapak ... & Ibu ...">
+    </div>
+
+    <div class="grup">
+        <h3>2. CALON MEMPELAI PRIA</h3>
+        <label>Nama Lengkap:</label>
+        <input type="text" id="pLengkap">
+        <label>Nama Panggilan:</label>
+        <input type="text" id="pPanggilan">
+        <label>Putra ke- :</label>
+        <input type="text" id="pPutraKe">
+        <label>Nama Orang Tua:</label>
+        <input type="text" id="pOrtu" placeholder="Bapak ... & Ibu ...">
+    </div> 
+
+    <div class="grup">
+        <h3>3. AKAD / PEMBERKATAN</h3>
+        <label>Hari, Tanggal:</label>
+        <input type="text" id="akadTgl">
+        <label>Jam:</label>
+        <input type="text" id="akadJam">
+        <label>Tempat / Alamat Lengkap:</label>
+        <textarea id="akadAlamat" rows="3"></textarea>
+    </div>
+
+    <div class="grup">
+        <h3>4. RESEPSI PERNIKAHAN</h3>
+        <label>Hari, Tanggal:</label>
+        <input type="text" id="resepsiTgl">
+        <label>Jam:</label>
+        <input type="text" id="resepsiJam">
+        <label>Tempat / Alamat Lengkap:</label>
+        <textarea id="resepsiAlamat" rows="3"></textarea>
+    </div>
+
+    <div class="grup">
+        <h3>5. TURUT MENGUNDANG</h3>
+        <label>Keluarga Pihak Pria:</label>
+        <textarea id="turutPria" rows="2"></textarea>
+        <label>Keluarga Pihak Wanita:</label>
+        <textarea id="turutWanita" rows="2"></textarea>
+    </div>
+
+    <p class="note">* Catatan: Foto dan Denah Lokasi bisa diinfokan menyusul melalui chat WhatsApp.</p>
+    <button onclick="kirimKeWA()">Kirim Data Orderan</button>
+</div>
+
+<script>
+    function kirimKeWA() {
+        // Mengambil semua data input berdasarkan ID yang sudah diperbaiki
+        let namaPemesan = document.getElementById("namaPemesan").value;
+        let noWa = document.getElementById("noWa").value;
+        let banyakOrder = document.getElementById("banyakOrder").value;
+        let formatUndangan = document.getElementById("formatUndangan").value;
+        let urutan = document.getElementById("urutan").value;
+        
+        let wLengkap = document.getElementById("wLengkap").value;
+        let wPanggilan = document.getElementById("wPanggilan").value;
+        let wPutriKe = document.getElementById("wPutriKe").value;
+        let wOrtu = document.getElementById("wOrtu").value;
+
+        let pLengkap = document.getElementById("pLengkap").value;
+        let pPanggilan = document.getElementById("pPanggilan").value;
+        let pPutraKe = document.getElementById("pPutraKe").value;
+        let pOrtu = document.getElementById("pOrtu").value;
+
+        let akadTgl = document.getElementById("akadTgl").value;
+        let akadJam = document.getElementById("akadJam").value;
+        let akadAlamat = document.getElementById("akadAlamat").value;
+
+        let resepsiTgl = document.getElementById("resepsiTgl").value;
+        let resepsiJam = document.getElementById("resepsiJam").value;
+        let resepsiAlamat = document.getElementById("resepsiAlamat").value;
+
+        let turutPria = document.getElementById("turutPria").value;
+        let turutWanita = document.getElementById("turutWanita").value;
+
+        // Menyusun format pesan WhatsApp
+        let pesan = `*FORM ORDER WEDDING - ZHAFRAN PRINTING*%0A%0A`;
+        pesan += `*DATA PEMESAN*%0A`;
+        pesan += `- Nama: ${namaPemesan}%0A`;
+        pesan += `- No WA: ${noWa}%0A`;
+        pesan += `- Jumlah: ${banyakOrder} pcs%0A`;
+        pesan += `- Format: ${formatUndangan}%0A`;
+        pesan += `- Didahulukan: ${urutan}%0A%0A`;
+        
+        pesan += `*1. CALON MEMPELAI WANITA*%0A`;
+        pesan += `- Lengkap: ${wLengkap}%0A`;
+        pesan += `- Panggilan: ${wPanggilan}%0A`;
+        pesan += `- Putri ke: ${wPutriKe}%0A`;
+        pesan += `- Nama Ortu: ${wOrtu}%0A%0A`;
+
+        pesan += `*2. CALON MEMPELAI PRIA*%0A`;
+        pesan += `- Lengkap: ${pLengkap}%0A`;
+        pesan += `- Panggilan: ${pPanggilan}%0A`;
+        pesan += `- Putra ke: ${pPutraKe}%0A`;
+        pesan += `- Nama Ortu: ${pOrtu}%0A%0A`;
+
+        pesan += `*3. AKAD / PEMBERKATAN*%0A`;
+        pesan += `- Tanggal: ${akadTgl}%0A`;
+        pesan += `- Jam: ${akadJam}%0A`;
+        pesan += `- Tempat: ${akadAlamat}%0A%0A`;
+
+        pesan += `*4. RESEPSI PERNIKAHAN*%0A`;
+        pesan += `- Tanggal: ${resepsiTgl}%0A`;
+        pesan += `- Jam: ${resepsiJam}%0A`;
+        pesan += `- Tempat: ${resepsiAlamat}%0A%0A`;
+
+        pesan += `*5. TURUT MENGUNDANG*%0A`;
+        pesan += `- Pihak Pria: ${turutPria}%0A`;
+        pesan += `- Pihak Wanita: ${turutWanita}%0A`;
+
+        // Ganti dengan nomor WhatsApp Zhafran Printing
+        let nomorWA = "6285343556117"; 
+        
+        // Buat link dan buka di WhatsApp
+        let linkWA = `https://wa.me/${nomorWA}?text=${pesan}`;
+        window.open(linkWA, "_blank");
+    }
+</script>
+
+</body>
+</html>
